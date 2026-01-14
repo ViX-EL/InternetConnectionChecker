@@ -1,0 +1,8 @@
+
+.vscode/
+obj/
+bin/
+
+*.app
+*.o
+*.out
